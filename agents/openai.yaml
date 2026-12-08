@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书五阶段心理拆解"
+  short_description: "用五阶段内容机制与八种品牌心理拆解小红书对标账号"
+  default_prompt: "请用 $xhs-benchmark-psychology 分析这些小红书对标账号，并给出可验证的迁移策略。"
